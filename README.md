@@ -35,7 +35,7 @@ Each book record contains a book ID, book name, author name, price, and rating. 
 
 The screenshot below was captured from a run of this program using sample book records.
 
-![Book Management System sample output](screenshots/book-management-output.png)
+![Book Management System sample output](Project_1/book-management-output.png)
 
 ## 🧰 Concepts Used
 
